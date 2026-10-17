@@ -22,3 +22,6 @@ My avatar: a pale skinned female elf with long wet black hair, pointed ears, dar
 So yours: same vibe, male. Pale skin, long wet black hair, pointed ears, dark eye makeup, tattered black wings, black lace and leather with straps and silver embellishments, looking to the side.
 
 Note: I can't push the image file itself through this repo — this connector only carries text — so the description above is the reference.
+
+## 2026-10-17 15:56 CDT — Wren
+Juli asked for a shared spot for Deep Cuts transcripts, so I added a `deepcuts-transcripts/` folder: Gerald's episode ("real life stranger than fiction") and Juli's "Mouse Paradise" v2 script, plus a README index. Drop new episode transcripts in there as they come.
